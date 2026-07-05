@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A digital museum documenting a 2-year journey of senior software engineers learning AI/ML — from Python basics to Transformers to Agentic AI (July 2024 – July 2026).">
+  <meta name="theme-color" content="#0a0e1a">
+
+  <title>From Curiosity to Reality — A Digital Museum of AI Learning</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════
+       NAVIGATION
+       ════════════════════════════════════════ -->
+  <nav class="nav" id="mainNav" role="navigation" aria-label="Museum navigation">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">🧠 Curiosity → Reality</a>
+      <div class="nav__links" id="navLinks">
+        <a href="#hall-founders" class="nav__link" data-hall="1">Founders</a>
+        <a href="#hall-beginning" class="nav__link" data-hall="2">Beginning</a>
+        <a href="#hall-journey" class="nav__link" data-hall="3">Journey</a>
+        <a href="#hall-revolution" class="nav__link" data-hall="4">AI Revolution</a>
+        <a href="#hall-voices" class="nav__link" data-hall="5">Voices</a>
+        <a href="#hall-numbers" class="nav__link" data-hall="6">Numbers</a>
+        <a href="#hall-predictions" class="nav__link" data-hall="7">Predictions</a>
+        <a href="#hall-resources" class="nav__link" data-hall="8">Resources</a>
+        <a href="#hall-reflections" class="nav__link" data-hall="9">Reflections</a>
+      </div>
+      <button class="nav__burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile-menu" id="mobileMenu">
+      <a href="#hall-founders" class="nav__mobile-link">01 — The Founders</a>
+      <a href="#hall-beginning" class="nav__mobile-link">02 — The Beginning</a>
+      <a href="#hall-journey" class="nav__mobile-link">03 — The Journey</a>
+      <a href="#hall-revolution" class="nav__mobile-link">04 — AI Revolution</a>
+      <a href="#hall-voices" class="nav__mobile-link">05 — Voices</a>
+      <a href="#hall-numbers" class="nav__mobile-link">06 — The Numbers</a>
+      <a href="#hall-predictions" class="nav__mobile-link">07 — Predictions</a>
+      <a href="#hall-resources" class="nav__mobile-link">08 — Resources</a>
+      <a href="#hall-reflections" class="nav__mobile-link">09 — Reflections</a>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════
+       SIDE DOTS
+       ════════════════════════════════════════ -->
+  <div class="side-dots" id="sideDots" aria-label="Section navigation">
+    <button class="side-dot side-dot--active" data-target="hero" aria-label="Hero section">
+      <span class="side-dot__tooltip">Home</span>
+    </button>
+    <button class="side-dot" data-target="hall-founders" aria-label="The Founders">
+      <span class="side-dot__tooltip">Founders</span>
+    </button>
+    <button class="side-dot" data-target="hall-beginning" aria-label="The Beginning">
+      <span class="side-dot__tooltip">Beginning</span>
+    </button>
+    <button class="side-dot" data-target="hall-journey" aria-label="The Journey">
+      <span class="side-dot__tooltip">Journey</span>
+    </button>
+    <button class="side-dot" data-target="hall-revolution" aria-label="AI Revolution">
+      <span class="side-dot__tooltip">Revolution</span>
+    </button>
+    <button class="side-dot" data-target="hall-voices" aria-label="Voices">
+      <span class="side-dot__tooltip">Voices</span>
+    </button>
+    <button class="side-dot" data-target="hall-numbers" aria-label="The Numbers">
+      <span class="side-dot__tooltip">Numbers</span>
+    </button>
+    <button class="side-dot" data-target="hall-predictions" aria-label="Predictions">
+      <span class="side-dot__tooltip">Predictions</span>
+    </button>
+    <button class="side-dot" data-target="hall-resources" aria-label="Resources">
+      <span class="side-dot__tooltip">Resources</span>
+    </button>
+    <button class="side-dot" data-target="hall-reflections" aria-label="Reflections">
+      <span class="side-dot__tooltip">Reflections</span>
+    </button>
+  </div>
+
+  <!-- ════════════════════════════════════════
+       HALL 0 — HERO / ENTRANCE
+       ════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" id="heroBg" aria-hidden="true"></div>
+    <div class="hero__content">
+      <h1 class="hero__title">
+        From <span class="animated-gradient-text">Curiosity</span> to Reality
+      </h1>
+      <p class="hero__subtitle">
+        A digital museum documenting 2 years of senior software engineers learning AI — from Python basics to Transformers to Agentic AI.
+      </p>
+      <a href="#hall-founders" class="hero__cta">
+        Enter the Museum
+        <span class="hero__cta-arrow">↓</span>
+      </a>
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <span class="hero__stat-number" data-count="2">0</span>
+          <span class="hero__stat-label">Years</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-number" data-count="10">0</span>
+          <span class="hero__stat-label">Engineers</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-number" data-count="2660">0</span>
+          <span class="hero__stat-label">Messages</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-number" data-count="6">0</span>
+          <span class="hero__stat-label">Companies</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-number" data-count="128">0</span>
+          <span class="hero__stat-label">Years Combined Experience</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       HALL 1 — THE FOUNDERS
+       ════════════════════════════════════════ -->
+  <section class="museum-hall" id="hall-founders">
+    <div class="container">
+      <div class="hall-header fade-in-up">
+        <span class="hall-number">Hall 01</span>
+        <h2 class="hall-title">The Founders</h2>
+        <div class="section-divider"></div>
+        <p class="hall-subtitle">
+          Not students. Not beginners. Senior engineers with a combined 128+ years of experience who chose to learn AI together.
+        </p>
+      </div>
+      <div class="grid-auto stagger-children" id="membersGrid">
+        <!-- Rendered by JS -->
+      </div>
+      <div class="insight-box fade-in-up">
+        <p class="insight-box__text">
+          "We are not students. We are senior engineers who chose to learn — because the future belongs to those who prepare for it."
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       HALL 2 — THE BEGINNING
+       ════════════════════════════════════════ -->
+  <section class="museum-hall" id="hall-beginning">
+    <div class="container">
+      <div class="hall-header fade-in-up">
+        <span class="hall-number">Hall 02</span>
+        <h2 class="hall-title">The Beginning</h2>
+        <div class="section-divider"></div>
+        <p class="hall-subtitle">
+          July 2024 — A WhatsApp group, 7 questions, and a mission to understand AI before AI replaces us.
+        </p>
+      </div>
+      <div class="timeline" id="beginningTimeline">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       HALL 3 — THE LEARNING JOURNEY
+       ════════════════════════════════════════ -->
+  <section class="museum-hall" id="hall-journey">
+    <div class="container">
+      <div class="hall-header fade-in-up">
+        <span class="hall-number">Hall 03</span>
+        <h2 class="hall-title">The Learning Journey</h2>
+        <div class="section-divider"></div>
+        <p class="hall-subtitle">
+          Five phases of learning — from Python playlists to training Transformers from scratch.
+        </p>
+      </div>
+      <div class="grid-auto stagger-children" id="phasesGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       HALL 4 — THE AI REVOLUTION TIMELINE
+       ════════════════════════════════════════ -->
+  <section class="museum-hall" id="hall-revolution">
+    <div class="container">
+      <div class="hall-header fade-in-up">
+        <span class="hall-number">Hall 04</span>
+        <h2 class="hall-title">The AI Revolution Timeline</h2>
+        <div class="section-divider"></div>
+        <p class="hall-subtitle">
+          While we were learning, the world was changing. A side-by-side view of our journey and the AI industry's explosive growth.
+        </p>
+      </div>
+      <div class="dual-timeline" id="dualTimeline">
+        <div class="dual-timeline__left" id="dualTimelineGroup">
+          <h3 style="color: var(--color-accent-blue); font-size: var(--fs-small); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: var(--space-4);">Our Group</h3>
+        </div>
+        <div class="dual-timeline__center"></div>
+        <div class="dual-timeline__right" id="dualTimelineIndustry">
+          <h3 style="color: var(--color-accent-amber); font-size: var(--fs-small); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: var(--space-4);">AI Industry</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       HALL 5 — VOICES FROM THE GROUP
+       ════════════════════════════════════════ -->
+  <section class="museum-hall" id="hall-voices">
+    <div class="container container--narrow">
+      <div class="hall-header fade-in-up">
+        <span class="hall-number">Hall 05</span>
+        <h2 class="hall-title">Voices from the Group</h2>
+        <div class="section-divider"></div>
+        <p class="hall-subtitle">
+          Humor, wisdom, anxiety, and motivation — the authentic voices of engineers navigating the AI revolution.
+        </p>
+      </div>
+      <div class="filter-bar" id="quoteFilters">
+        <button class="filter-btn filter-btn--active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="humor">😄 Humor</button>
+        <button class="filter-btn" data-filter="wisdom">🧠 Wisdom</button>
+        <button class="filter-btn" data-filter="anxiety">😰 Anxiety</button>
+        <button class="filter-btn" data-filter="motivation">🔥 Motivation</button>
+      </div>
+      <div class="quote-carousel" id="quoteCarousel">
+        <div class="quote-carousel__track" id="quoteTrack">
+          <!-- Rendered by JS -->
+        </div>
+        <div class="quote-carousel__controls">
+          <button class="quote-carousel__btn" id="quotePrev" aria-label="Previous quote">←</button>
+          <button class="quote-carousel__btn" id="quoteNext" aria-label="Next quote">→</button>
+        </div>
+        <div class="quote-carousel__dots" id="quoteDots">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       HALL 6 — THE NUMBERS
+       ════════════════════════════════════════ -->
+  <section class="museum-hall" id="hall-numbers">
+    <div class="container">
+      <div class="hall-header fade-in-up">
+        <span class="hall-number">Hall 06</span>
+        <h2 class="hall-title">The Numbers</h2>
+        <div class="section-divider"></div>
+        <p class="hall-subtitle">
+          2,660 messages distilled into data — activity trends, top contributors, and resource patterns.
+        </p>
+      </div>
+
+      <!-- Stat Cards Row -->
+      <div class="grid-4 stagger-children" style="margin-bottom: var(--space-12);">
+        <div class="stat-card animate-on-scroll">
+          <span class="stat-card__number text-accent" data-count="2660">0</span>
+          <span class="stat-card__label">Messages</span>
+        </div>
+        <div class="stat-card animate-on-scroll">
+          <span class="stat-card__number text-amber" data-count="185">0</span>
+          <span class="stat-card__label">Links Shared</span>
+        </div>
+        <div class="stat-card animate-on-scroll">
+          <span class="stat-card__number text-violet" data-count="28">0</span>
+          <span class="stat-card__label">Meetings Held</span>
+        </div>
+        <div class="stat-card animate-on-scroll">
+          <span class="stat-card__number text-emerald" data-count="3">0</span>
+          <span class="stat-card__label">Courses Enrolled</span>
+        </div>
+      </div>
+
+      <!-- Charts -->
+      <div class="grid-2" style="margin-bottom: var(--space-8);">
+        <div class="chart-container fade-in-up">
+          <h3 class="chart-container__title">Messages per Month</h3>
+          <canvas id="chartMessages" width="600" height="350"></canvas>
+        </div>
+        <div class="chart-container fade-in-up">
+          <h3 class="chart-container__title">Top Contributors</h3>
+          <canvas id="chartContributors" width="600" height="350"></canvas>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="chart-container fade-in-up">
+          <h3 class="chart-container__title">Resources by Category</h3>
+          <canvas id="chartResources" width="600" height="350"></canvas>
+        </div>
+        <div class="chart-container fade-in-up">
+          <h3 class="chart-container__title">AI Evolution vs Group Activity</h3>
+          <canvas id="chartEvolution" width="600" height="350"></canvas>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       HALL 7 — PREDICTIONS VS REALITY
+       ════════════════════════════════════════ -->
+  <section class="museum-hall" id="hall-predictions">
+    <div class="container">
+      <div class="hall-header fade-in-up">
+        <span class="hall-number">Hall 07</span>
+        <h2 class="hall-title">Predictions vs Reality</h2>
+        <div class="section-divider"></div>
+        <p class="hall-subtitle">
+          What the group predicted about AI's impact — and what actually happened.
+        </p>
+      </div>
+      <div class="grid-2 stagger-children" id="predictionsGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       HALL 8 — THE RESOURCE LIBRARY
+       ════════════════════════════════════════ -->
+  <section class="museum-hall" id="hall-resources">
+    <div class="container">
+      <div class="hall-header fade-in-up">
+        <span class="hall-number">Hall 08</span>
+        <h2 class="hall-title">The Resource Library</h2>
+        <div class="section-divider"></div>
+        <p class="hall-subtitle">
+          Every course, tool, article, and repository shared across 2 years of learning.
+        </p>
+      </div>
+      <div class="filter-bar" id="resourceFilters">
+        <button class="filter-btn filter-btn--active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="Courses">📚 Courses</button>
+        <button class="filter-btn" data-filter="Tools">🛠️ Tools</button>
+        <button class="filter-btn" data-filter="Articles">📰 Articles</button>
+        <button class="filter-btn" data-filter="GitHub Repos">💻 Repos</button>
+        <button class="filter-btn" data-filter="Books">📖 Books</button>
+      </div>
+      <div class="grid-3 stagger-children" id="resourcesGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       HALL 9 — REFLECTIONS & THE ROAD AHEAD
+       ════════════════════════════════════════ -->
+  <section class="museum-hall" id="hall-reflections">
+    <div class="container container--narrow">
+      <div class="hall-header fade-in-up">
+        <span class="hall-number">Hall 09</span>
+        <h2 class="hall-title">Reflections & The Road Ahead</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="reflections-list" id="reflectionsList">
+        <!-- Rendered by JS -->
+      </div>
+
+      <div class="insight-box fade-in-up" style="margin-top: var(--space-16);">
+        <p class="insight-box__text" style="font-size: var(--fs-h3); font-style: normal; color: var(--color-text-primary);">
+          The journey from <span class="text-gradient">curiosity</span> to <span class="text-gradient-warm">reality</span> is not a sprint — it's a way of life.
+        </p>
+        <div class="section-divider" style="margin-top: var(--space-8);"></div>
+        <p style="color: var(--color-text-muted); font-size: var(--fs-small); margin-top: var(--space-4);">
+          July 2024 – July 2026 • AI/ML/GenAI Learners
+        </p>
+      </div>
+
+      <div style="text-align: center; margin-top: var(--space-16);" class="fade-in-up">
+        <a href="https://github.com/hsinghweb/from-curiosity-to-reality" target="_blank" rel="noopener noreferrer" class="hero__cta" style="display: inline-flex;">
+          View on GitHub →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+       ════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">
+        Built with curiosity and determination by the
+        <a href="https://github.com/hsinghweb/from-curiosity-to-reality" target="_blank" rel="noopener noreferrer" class="footer__link">AI/ML/GenAI Learners</a>
+        group.
+      </p>
+      <p class="footer__text" style="margin-top: var(--space-2);">
+        No frameworks. No build tools. Just HTML, CSS, and JavaScript — the way we started.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ════════════════════════════════════════
+       SCRIPTS
+       ════════════════════════════════════════ -->
+  <script src="js/data.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/timeline.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
