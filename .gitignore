@@ -1,0 +1,18 @@
+# Node modules (if we ever add a build step)
+node_modules/
+
+# Mac OS
+.DS_Store
+
+# IDE and Editors
+.vscode/
+.idea/
+*.swp
+
+# Raw Chat Data (Important: Don't commit raw chat with personal info to public repo, only the processed JSON data)
+*.txt
+!requirements.txt
+
+# Python cache (if used for extraction)
+__pycache__/
+*.pyc
